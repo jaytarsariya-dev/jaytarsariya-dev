@@ -2,7 +2,7 @@
 
 ### React Native Developer | Mobile Application Developer
 
-I'm a React Native Developer with **1+ year of experience** in mobile application development. I enjoy building responsive, user-friendly mobile applications and continuously improving my skills in modern technologies.
+I'm a React Native Developer with **1.5+ year of experience** in mobile application development. I enjoy building responsive, user-friendly mobile applications and continuously improving my skills in modern technologies.
 
 ### 🛠️ Tech Stack
 
